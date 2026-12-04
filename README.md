@@ -78,8 +78,6 @@ My development environment is built around productivity, creativity, and enginee
 | 🍎 MacBook Pro | Primary development machine |
 | 💻 Hewlett-Packard (HP) | Secondary workstation |
 | 🖥️ External Monitor | Extended display for multitasking |
-| ⌨️ High-Tech Keyboard | Comfortable and efficient coding |
-| 🖱️ Wireless Mouse | Precision and productivity |
 
 **My setup, my productivity space, my engineering lab.** 🚀
 
@@ -90,6 +88,7 @@ My development environment is built around productivity, creativity, and enginee
 I'm always open to meaningful collaborations, interesting projects, and opportunities to build impactful products.
 
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/festus-demilade-oni/)
+- 🌐 Portfolio: [Explore my Portfolio](https://festusoni.me)
 - 📧 Email: festudemiladeoni@gmail.com
 - 🐙 GitHub: [Follow me](https://github.com/Fesdem)
 
