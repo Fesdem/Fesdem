@@ -61,14 +61,6 @@ I enjoy turning complex ideas into functional, maintainable, and beautiful appli
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fesdem&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Fesdem&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ## 🖥️ My Workspace
 
 My development environment is built around productivity, creativity, and engineering excellence.
